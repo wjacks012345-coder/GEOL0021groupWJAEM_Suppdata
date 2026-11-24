@@ -313,7 +313,7 @@ BioGeoBEARS_run_object$max_range_size = max_range_size
 BioGeoBEARS_run_object$min_branchlength = 0.000001    # Min to treat tip as a direct ancestor (no speciation event)
 BioGeoBEARS_run_object$include_null_range = TRUE    # set to FALSE for e.g. DEC* model, DEC*+J, etc.
 # (For DEC* and other "*" models, please cite: Massana, Kathryn A.; Beaulieu, 
-#  Jeremy M.; Matzke, Nicholas J.; O’Meara, Brian C. (2015). Non-null Effects of 
+#  Jeremy M.; Matzke, Nicholas J.; Oï¿½Meara, Brian C. (2015). Non-null Effects of 
 #  the Null Range in Biogeographic Models: Exploring Parameter Estimation in the 
 #  DEC Model. bioRxiv,  http://biorxiv.org/content/early/2015/09/16/026914 )
 # Also: search script on "include_null_range" for other places to change
@@ -423,7 +423,7 @@ BioGeoBEARS_run_object$max_range_size = max_range_size
 BioGeoBEARS_run_object$min_branchlength = 0.000001    # Min to treat tip as a direct ancestor (no speciation event)
 BioGeoBEARS_run_object$include_null_range = TRUE    # set to FALSE for e.g. DEC* model, DEC*+J, etc.
 # (For DEC* and other "*" models, please cite: Massana, Kathryn A.; Beaulieu, 
-#  Jeremy M.; Matzke, Nicholas J.; O’Meara, Brian C. (2015). Non-null Effects of 
+#  Jeremy M.; Matzke, Nicholas J.; Oï¿½Meara, Brian C. (2015). Non-null Effects of 
 #  the Null Range in Biogeographic Models: Exploring Parameter Estimation in the 
 #  DEC Model. bioRxiv,  http://biorxiv.org/content/early/2015/09/16/026914 )
 # Also: search script on "include_null_range" for other places to change
@@ -567,7 +567,7 @@ BioGeoBEARS_run_object$max_range_size = max_range_size
 BioGeoBEARS_run_object$min_branchlength = 0.000001    # Min to treat tip as a direct ancestor (no speciation event)
 BioGeoBEARS_run_object$include_null_range = TRUE    # set to FALSE for e.g. DEC* model, DEC*+J, etc.
 # (For DEC* and other "*" models, please cite: Massana, Kathryn A.; Beaulieu, 
-#  Jeremy M.; Matzke, Nicholas J.; O’Meara, Brian C. (2015). Non-null Effects of 
+#  Jeremy M.; Matzke, Nicholas J.; Oï¿½Meara, Brian C. (2015). Non-null Effects of 
 #  the Null Range in Biogeographic Models: Exploring Parameter Estimation in the 
 #  DEC Model. bioRxiv,  http://biorxiv.org/content/early/2015/09/16/026914 )
 # Also: search script on "include_null_range" for other places to change
@@ -649,7 +649,7 @@ BioGeoBEARS_run_object$max_range_size = max_range_size
 BioGeoBEARS_run_object$min_branchlength = 0.000001    # Min to treat tip as a direct ancestor (no speciation event)
 BioGeoBEARS_run_object$include_null_range = TRUE    # set to FALSE for e.g. DEC* model, DEC*+J, etc.
 # (For DEC* and other "*" models, please cite: Massana, Kathryn A.; Beaulieu, 
-#  Jeremy M.; Matzke, Nicholas J.; O’Meara, Brian C. (2015). Non-null Effects of 
+#  Jeremy M.; Matzke, Nicholas J.; Oï¿½Meara, Brian C. (2015). Non-null Effects of 
 #  the Null Range in Biogeographic Models: Exploring Parameter Estimation in the 
 #  DEC Model. bioRxiv,  http://biorxiv.org/content/early/2015/09/16/026914 )
 # Also: search script on "include_null_range" for other places to change
@@ -827,7 +827,7 @@ BioGeoBEARS_run_object$max_range_size = max_range_size
 BioGeoBEARS_run_object$min_branchlength = 0.000001    # Min to treat tip as a direct ancestor (no speciation event)
 BioGeoBEARS_run_object$include_null_range = TRUE    # set to FALSE for e.g. DEC* model, DEC*+J, etc.
 # (For DEC* and other "*" models, please cite: Massana, Kathryn A.; Beaulieu, 
-#  Jeremy M.; Matzke, Nicholas J.; O’Meara, Brian C. (2015). Non-null Effects of 
+#  Jeremy M.; Matzke, Nicholas J.; Oï¿½Meara, Brian C. (2015). Non-null Effects of 
 #  the Null Range in Biogeographic Models: Exploring Parameter Estimation in the 
 #  DEC Model. bioRxiv,  http://biorxiv.org/content/early/2015/09/16/026914 )
 # Also: search script on "include_null_range" for other places to change
@@ -916,7 +916,7 @@ BioGeoBEARS_run_object$max_range_size = max_range_size
 BioGeoBEARS_run_object$min_branchlength = 0.000001    # Min to treat tip as a direct ancestor (no speciation event)
 BioGeoBEARS_run_object$include_null_range = TRUE    # set to FALSE for e.g. DEC* model, DEC*+J, etc.
 # (For DEC* and other "*" models, please cite: Massana, Kathryn A.; Beaulieu, 
-#  Jeremy M.; Matzke, Nicholas J.; O’Meara, Brian C. (2015). Non-null Effects of 
+#  Jeremy M.; Matzke, Nicholas J.; Oï¿½Meara, Brian C. (2015). Non-null Effects of 
 #  the Null Range in Biogeographic Models: Exploring Parameter Estimation in the 
 #  DEC Model. bioRxiv,  http://biorxiv.org/content/early/2015/09/16/026914 )
 # Also: search script on "include_null_range" for other places to change

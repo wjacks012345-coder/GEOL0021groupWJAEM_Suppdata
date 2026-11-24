@@ -1,7 +1,8 @@
 #to make correct list with dates for cal 3 make two files in table format
 #read in 1st file (see example files on Moodle for the correct formatting)
 #(replace the "inttimesNeosuchia.txt" bit with your own file name
-times.table <- read.table("inttimesNeosuchia.txt")
+
+times.table <- read.csv("chiroptera_bins.csv", header=TRUE)
 int.times <- as.data.frame(times.table)
 
 #to check if it worked:
@@ -16,7 +17,7 @@ str(int.times)
 #read in 2nd file
 #(replace the "taxtimesNeosuchia.txt" bit with your own file name
 
-tax.table <- read.table("taxtimesNeosuchia.txt")
+tax.table <- read.csv("chiroptera_times.csv", header=TRUE, sep=",")
 taxon.times <- as.data.frame(tax.table)
 
 #to check if it worked:
@@ -30,11 +31,11 @@ str(taxon.times)
 
 #merge the two as a list
 
-NeosuchiaData <- list(int.times = int.times, taxon.times = taxon.times)
+chiropData <- list(int.times = int.times, taxon.times = taxon.times)
 
 #to check if it worked:
 
-str(NeosuchiaData)
+str(chiropData)
 
 #should give something like this: 
 #List of 2
@@ -47,17 +48,17 @@ str(NeosuchiaData)
 
 # also check to see lists again:
 
-NeosuchiaData[[1]]
-NeosuchiaData[[2]] 
+chiropData[[1]]
+chiropData[[2]] 
 
 #to export list as .txt: (might have to be reconverted to data frame though)
 
-cat(capture.output(print(NeosuchiaData), file="Neosuchiatimelist.txt"))
+cat(capture.output(print(chiropData), file="chiropteratimelist.txt"))
 
 #save as rdata object for reopening and using in cal3
 
-save(NeosuchiaData,file="NeosuchiaTimeList.rdata")
+save(chiropData,file="chiropteratimelist.rdata")
 
 #to load file for future sessions:
 
-load("NeosuchiaTimeList.rdata")
+load("chiropteratimelist.rdata")
