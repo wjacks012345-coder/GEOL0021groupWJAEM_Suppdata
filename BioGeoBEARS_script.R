@@ -1,3 +1,4 @@
+traceback()
 #######################################################
 # This is an introductory example script for the 
 # R package "BioGeoBEARS" by Nick Matzke
@@ -53,18 +54,30 @@
 #Go to https://groups.google.com/forum/#!topic/biogeobears/2f9etrphhmg
 #and install RTools
 
-install.packages("devtools", dependencies=TRUE)
-install.packages("rexpokit", dependencies=TRUE)
-install.packages("FD", dependencies=TRUE)
-install.packages("snow", dependencies=TRUE)
-install.packages("parallel", dependencies=TRUE)
-install.packages("cladoRcpp", dependencies=TRUE)
-install.packages("GenSA", dependencies=TRUE)
+### IF YOU HAVE NOT INSTALLED THESE, UNHASH THEM
 
-#You have to load BioGeoBEARS from Github now with the following command: 
-
+#install.packages("devtools", dependencies=TRUE)
+#install.packages("rexpokit", type = "source")
+#install.packages("FD", dependencies=TRUE, type = 'source')
+#install.packages("snow", dependencies=TRUE)
+#install.packages("parallel", dependencies=TRUE)
+#install.packages("cladoRcpp", dependencies=TRUE)
+#install.packages("GenSA", dependencies=TRUE)
+#install.packages("phylobase", dependencies=TRUE)
+#install.packages("Rcpp", dependencies=TRUE, sources = TRUE)
+#install.packages("ape", dependencies=TRUE)
+#install.packages("phytools", dependencies=TRUE)
+packageVersion(pkg="BioGeoBEARS")
 library(devtools)
-devtools::install_github(repo='nmatzke/BioGeoBEARS', force=TRUE)
+#devtools::install_version("MultinomialCI")
+library(MultinomialCI)
+#You have to load BioGeoBEARS from Github now with the following command: 
+library(rexpokit)
+library(ape)
+library(Rcpp)
+library(phylobase)
+library(cladoRcpp)
+#remotes::install_github(repo = "nmatzke/BioGeoBEARS", force=TRUE)
 
 #Note: this is where most the problems happen, there are a couple of things
 #you can do:
@@ -81,25 +94,27 @@ devtools::install_github(repo='nmatzke/BioGeoBEARS', force=TRUE)
 
 #library(devtools)
 #install_version("kexpmv", version = "0.0.3", repos = "http://cran.us.r-project.org")
-
-
+#library(kexpmv)
 #######################################################
 #load packages
-library(rexpokit)
-library(cladoRcpp)
-library(BioGeoBEARS)
 
-library(GenSA)    # GenSA is better than optimx (although somewhat slower)
-library(FD)       # for FD::maxent() (make sure this is up-to-date)
-library(snow)     # (if you want to use multicore functionality; some systems/R versions prefer library(parallel), try either)
+
+library(BioGeoBEARS)
+library(GenSA) 
+  # for GenSA::GenSA() (make sure this is up-to-date)
+   # GenSA is better than optimx (although somewhat slower)
+update.packages(oldPkgs = "FD", ask = FALSE)
+library(FD)   # for FD::maxent() (make sure this is up-to-date)
+library(snow)  
+  # (if you want to use multicore functionality; some systems/R versions prefer library(parallel), try either)
 library(parallel)
+
 
 #This should do it - if any of the above packages don't load, install them in R and load them again
 #!!IMPORTANT!!!
 #check if you have version 1.1 of BioGeoBEARS installed!!!!!
 #If you had an older one installed previously you might have to close and restart R even if it shows 1.1 or otherwise it won't work
 
-packageVersion(pkg="BioGeoBEARS")
 
 
 #######################################################
@@ -116,11 +131,11 @@ packageVersion(pkg="BioGeoBEARS")
 # Set your working directory for output files
 # default here is your home directory ("~")
 # Change this as you like
-# wd = np("~")
-# setwd(wd)
+#wd = np("thegatheringofthejuggalos")
+#setwd(wd)
 
 # Double-check your working directory with getwd()
-# getwd()
+print(getwd())
 
 # You can also set your working directory with the menu interface
 # via 'Sessions' in RStudio and 'File' -> 'Change dir' in R
