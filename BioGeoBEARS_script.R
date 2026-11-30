@@ -201,7 +201,7 @@ list.files(extdata_dir)
 # The script for how to do this is on Moodle.
 
 # "trfn" = "tree file name"
-trfn = ("tree20anewa.newick")
+trfn = ("example_bgb/tree20anewa.newick")
 
 # Look at the raw Newick file:
 moref(trfn)
@@ -257,7 +257,7 @@ axisPhylo() # plots timescale
 ######################################################
 
 #load the data into R!
-geogfn = ("NeosuchiaGeog.data")
+geogfn = ("example_bgb/NeosuchiaGeog.data")
 
 # Look at the raw geography text file:
 moref(geogfn)
@@ -352,11 +352,11 @@ BioGeoBEARS_run_object$include_null_range = TRUE    # set to FALSE for e.g. DEC*
 #	thus the dispersal factor is 0.000001.
 #
 # Uncomment files you wish to use in time-stratified analyses:
-BioGeoBEARS_run_object$timesfn = "timeperiods.txt"
-BioGeoBEARS_run_object$dispersal_multipliers_fn = "dispersalmultipliersberingallowed.txt"
-#BioGeoBEARS_run_object$areas_allowed_fn = "areas_allowed.txt"
-#BioGeoBEARS_run_object$areas_adjacency_fn = "areas_adjacency.txt"
-#BioGeoBEARS_run_object$distsfn = "distances_matrix.txt"
+BioGeoBEARS_run_object$timesfn = "example_bgb/timeperiods.txt"
+BioGeoBEARS_run_object$dispersal_multipliers_fn = "example_bgb/dispersalmultipliersberingallowed.txt"
+#BioGeoBEARS_run_object$areas_allowed_fn = "example_bgb/areas_allowed.txt"
+#BioGeoBEARS_run_object$areas_adjacency_fn = "example_bgb/areas_adjacency.txt"
+#BioGeoBEARS_run_object$distsfn = "example_bgb/distances_matrix.txt"
 # See notes on the distances model on PhyloWiki's BioGeoBEARS updates page.
 
 # Speed options and multicore processing if desired
@@ -364,7 +364,7 @@ library(parallel)
 BioGeoBEARS_run_object$on_NaN_error = -1e50    # returns very low lnL if parameters produce NaN error (underflow check)
 BioGeoBEARS_run_object$speedup = TRUE          # shorcuts to speed ML search; use FALSE if worried (e.g. >3 params)
 BioGeoBEARS_run_object$use_optimx = 'GenSA'    # if FALSE, use optim() instead of optimx()
-BioGeoBEARS_run_object$num_cores_to_use = 4
+BioGeoBEARS_run_object$num_cores_to_use = 8
 # (use more cores to speed it up; this requires
 # library(parallel) and/or library(snow). The package "parallel" 
 # is now default on Macs in R 3.0+, but apparently still 
@@ -444,11 +444,11 @@ BioGeoBEARS_run_object$include_null_range = TRUE    # set to FALSE for e.g. DEC*
 # Also: search script on "include_null_range" for other places to change
 
 # Set up a time-stratified analysis:
-BioGeoBEARS_run_object$timesfn = "timeperiods.txt"
-BioGeoBEARS_run_object$dispersal_multipliers_fn = "dispersalmultipliersberingallowed.txt"
-#BioGeoBEARS_run_object$areas_allowed_fn = "areas_allowed.txt"
-#BioGeoBEARS_run_object$areas_adjacency_fn = "areas_adjacency.txt"
-#BioGeoBEARS_run_object$distsfn = "distances_matrix.txt"
+BioGeoBEARS_run_object$timesfn = "example_bgb/timeperiods.txt"
+BioGeoBEARS_run_object$dispersal_multipliers_fn = "example_bgb/dispersalmultipliersberingallowed.txt"
+#BioGeoBEARS_run_object$areas_allowed_fn = "example_bgb/areas_allowed.txt"
+#BioGeoBEARS_run_object$areas_adjacency_fn = "example_bgb/areas_adjacency.txt"
+#BioGeoBEARS_run_object$distsfn = "example_bgb/distances_matrix.txt"
 # See notes on the distances model on PhyloWiki's BioGeoBEARS updates page.
 
 # Speed options and multicore processing if desired
@@ -588,11 +588,11 @@ BioGeoBEARS_run_object$include_null_range = TRUE    # set to FALSE for e.g. DEC*
 # Also: search script on "include_null_range" for other places to change
 
 # Set up a time-stratified analysis:
-BioGeoBEARS_run_object$timesfn = "timeperiods.txt"
-BioGeoBEARS_run_object$dispersal_multipliers_fn = "dispersalmultipliersberingallowed.txt"
-#BioGeoBEARS_run_object$areas_allowed_fn = "areas_allowed.txt"
-#BioGeoBEARS_run_object$areas_adjacency_fn = "areas_adjacency.txt"
-#BioGeoBEARS_run_object$distsfn = "distances_matrix.txt"
+BioGeoBEARS_run_object$timesfn = "example_bgb/timeperiods.txt"
+BioGeoBEARS_run_object$dispersal_multipliers_fn = "example_bgb/dispersalmultipliersberingallowed.txt"
+#BioGeoBEARS_run_object$areas_allowed_fn = "example_bgb/areas_allowed.txt"
+#BioGeoBEARS_run_object$areas_adjacency_fn = "example_bgb/areas_adjacency.txt"
+#BioGeoBEARS_run_object$distsfn = "example_bgb/distances_matrix.txt"
 # See notes on the distances model on PhyloWiki's BioGeoBEARS updates page.
 
 # Speed options and multicore processing if desired
@@ -670,11 +670,11 @@ BioGeoBEARS_run_object$include_null_range = TRUE    # set to FALSE for e.g. DEC*
 # Also: search script on "include_null_range" for other places to change
 
 # Set up a time-stratified analysis:
-BioGeoBEARS_run_object$timesfn = "timeperiods.txt"
-BioGeoBEARS_run_object$dispersal_multipliers_fn = "dispersalmultipliersberingallowed.txt"
-#BioGeoBEARS_run_object$areas_allowed_fn = "areas_allowed.txt"
-#BioGeoBEARS_run_object$areas_adjacency_fn = "areas_adjacency.txt"
-#BioGeoBEARS_run_object$distsfn = "distances_matrix.txt"
+BioGeoBEARS_run_object$timesfn = "example_bgb/timeperiods.txt"
+BioGeoBEARS_run_object$dispersal_multipliers_fn = "example_bgb/dispersalmultipliersberingallowed.txt"
+#BioGeoBEARS_run_object$areas_allowed_fn = "example_bgb/areas_allowed.txt"
+#BioGeoBEARS_run_object$areas_adjacency_fn = "example_bgb/areas_adjacency.txt"
+#BioGeoBEARS_run_object$distsfn = "example_bgb/distances_matrix.txt"
 # See notes on the distances model on PhyloWiki's BioGeoBEARS updates page.
 
 # Speed options and multicore processing if desired
@@ -848,11 +848,11 @@ BioGeoBEARS_run_object$include_null_range = TRUE    # set to FALSE for e.g. DEC*
 # Also: search script on "include_null_range" for other places to change
 
 # Set up a time-stratified analysis:
-BioGeoBEARS_run_object$timesfn = "timeperiods.txt"
-BioGeoBEARS_run_object$dispersal_multipliers_fn = "dispersalmultipliersberingallowed.txt"
-#BioGeoBEARS_run_object$areas_allowed_fn = "areas_allowed.txt"
-#BioGeoBEARS_run_object$areas_adjacency_fn = "areas_adjacency.txt"
-#BioGeoBEARS_run_object$distsfn = "distances_matrix.txt"
+BioGeoBEARS_run_object$timesfn = "example_bgb/timeperiods.txt"
+BioGeoBEARS_run_object$dispersal_multipliers_fn = "example_bgb/dispersalmultipliersberingallowed.txt"
+#BioGeoBEARS_run_object$areas_allowed_fn = "example_bgb/areas_allowed.txt"
+#BioGeoBEARS_run_object$areas_adjacency_fn = "example_bgb/areas_adjacency.txt"
+#BioGeoBEARS_run_object$distsfn = "example_bgb/distances_matrix.txt"
 # See notes on the distances model on PhyloWiki's BioGeoBEARS updates page.
 
 # Speed options and multicore processing if desired
@@ -937,11 +937,11 @@ BioGeoBEARS_run_object$include_null_range = TRUE    # set to FALSE for e.g. DEC*
 # Also: search script on "include_null_range" for other places to change
 
 # Set up a time-stratified analysis:
-BioGeoBEARS_run_object$timesfn = "timeperiods.txt"
-BioGeoBEARS_run_object$dispersal_multipliers_fn = "dispersalmultipliersberingallowed.txt"
-#BioGeoBEARS_run_object$areas_allowed_fn = "areas_allowed.txt"
-#BioGeoBEARS_run_object$areas_adjacency_fn = "areas_adjacency.txt"
-#BioGeoBEARS_run_object$distsfn = "distances_matrix.txt"
+BioGeoBEARS_run_object$timesfn = "example_bgb/timeperiods.txt"
+BioGeoBEARS_run_object$dispersal_multipliers_fn = "example_bgb/dispersalmultipliersberingallowed.txt"
+#BioGeoBEARS_run_object$areas_allowed_fn = "example_bgb/areas_allowed.txt"
+#BioGeoBEARS_run_object$areas_adjacency_fn = "example_bgb/areas_adjacency.txt"
+#BioGeoBEARS_run_object$distsfn = "example_bgb/distances_matrix.txt"
 # See notes on the distances model on PhyloWiki's BioGeoBEARS updates page.
 
 # Speed options and multicore processing if desired
