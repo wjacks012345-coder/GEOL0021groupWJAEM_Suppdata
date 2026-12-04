@@ -2,8 +2,9 @@
 #read in 1st file (see example files on Moodle for the correct formatting)
 #(replace the "inttimesNeosuchia.txt" bit with your own file name
 
-times.table <- read.csv("chiroptera_bins.csv", header=TRUE)
+times.table <- read.csv("Cal3/Bat Taxa - Cal3_times.csv", header=TRUE, row.names=1)
 int.times <- as.data.frame(times.table)
+colnames(int.times) <- c("start_time", "end_time")
 
 #to check if it worked:
 
@@ -11,14 +12,15 @@ str(int.times)
 
 #should give: 
 #'data.frame':   41 obs. of  2 variables:
-# $ start_time: num  202 199 183 174 164 ...taax
-# $ end_time  : num  199 183 174 164 157 ...
+# $ first_int: int  202 199 183 174 164 ...taax
+# $ last_int  : int  199 183 174 164 157 ...
 
 #read in 2nd file
 #(replace the "taxtimesNeosuchia.txt" bit with your own file name
 
-tax.table <- read.csv("chiroptera_times.csv", header=TRUE, sep=",")
-taxon.times <- as.data.frame(tax.table)
+bins.table <- read.csv("Cal3/Bat Taxa - Cal3_bins.csv", header=TRUE, row.names=1)
+taxon.times <- as.data.frame(bins.table)
+colnames(taxon.times) <- c("first_int", "last_int")
 
 #to check if it worked:
 
@@ -31,7 +33,7 @@ str(taxon.times)
 
 #merge the two as a list
 
-chiropData <- list(int.times = int.times, taxon.times = taxon.times)
+chiropData <- list(int.times = int.times,taxon.times = taxon.times)
 
 #to check if it worked:
 
@@ -53,12 +55,8 @@ chiropData[[2]]
 
 #to export list as .txt: (might have to be reconverted to data frame though)
 
-cat(capture.output(print(chiropData), file="chiropteratimelist.txt"))
+cat(capture.output(print(chiropData), file="cal3/battimelist.txt"))
 
 #save as rdata object for reopening and using in cal3
 
-save(chiropData,file="chiropteratimelist.rdata")
-
-#to load file for future sessions:
-
-load("chiropteratimelist.rdata")
+save(batData, file="Cal3/battimelist.rdata")
