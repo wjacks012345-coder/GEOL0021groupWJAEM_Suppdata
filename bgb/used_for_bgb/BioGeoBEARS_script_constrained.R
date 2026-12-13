@@ -435,7 +435,6 @@ check_BioGeoBEARS_run(BioGeoBEARS_run_object)
 # For a slow analysis, run once, then set runslow=FALSE to just 
 # load the saved result.
 
-### WILL: how does runslow false work?
 runslow = FALSE
 resfn = "tr1DEC_M0_constrained_v1.Rdata"
 if (runslow)
@@ -686,7 +685,7 @@ BioGeoBEARS_run_object$BioGeoBEARS_model_object@params_table["mx01v","est"] = 0.
 
 check_BioGeoBEARS_run(BioGeoBEARS_run_object)
 
-runslow = TRUE
+runslow = FALSE
 resfn = "tr1DIVALIKE_M0_constrained_v1.Rdata"
 if (runslow)
     {
@@ -785,7 +784,7 @@ BioGeoBEARS_run_object$BioGeoBEARS_model_object@params_table["j","max"] = 1.9999
 check_BioGeoBEARS_run(BioGeoBEARS_run_object)
 
 resfn = "tr1DIVALIKE+J_M0_constrained_v1.Rdata"
-runslow = TRUE
+runslow = FALSE
 if (runslow)
     {
     #sourceall("/Dropbox/_njm/__packages/BioGeoBEARS_setup/")
@@ -953,7 +952,7 @@ BioGeoBEARS_run_object$BioGeoBEARS_model_object@params_table["mx01y","est"] = 0.
 # Check the inputs
 check_BioGeoBEARS_run(BioGeoBEARS_run_object)
 
-runslow = TRUE
+runslow = FALSE
 resfn = "tr1BAYAREALIKE_M0_constrained_v1.Rdata"
 if (runslow)
     {
@@ -1073,7 +1072,7 @@ BioGeoBEARS_run_object$BioGeoBEARS_model_object@params_table["j","max"] = 0.9999
 check_BioGeoBEARS_run(BioGeoBEARS_run_object)
 
 resfn = "tr1BAYAREALIKE+J_M0_constrained_v1.Rdata"
-runslow = TRUE
+runslow = FALSE
 if (runslow)
     {
     res = bears_optim_run(BioGeoBEARS_run_object)

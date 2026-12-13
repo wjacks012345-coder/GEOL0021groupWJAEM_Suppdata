@@ -172,8 +172,8 @@ list.files(extdata_dir)
 #######################################################
 # Example files are given below. To run your own data,
 # make the below lines point to your own files, e.g.
-trfn = ("use_for_analysis/tree1_rep.tre")
-geogfn = ("use_for_analysis/Bat Taxa - Geog_data.txt")
+trfn = ("bgb/used_for_bgb/tree3_rep.tre")
+geogfn = ("bgb/used_for_bgb/Bat Taxa - Geog_data.txt")
 
 #######################################################
 # Phylogeny file
@@ -415,6 +415,15 @@ BioGeoBEARS_run_object$return_condlikes_table = TRUE
 BioGeoBEARS_run_object$calc_TTL_loglike_from_condlikes_table = TRUE
 BioGeoBEARS_run_object$calc_ancprobs = TRUE    # get ancestral states from optim run
 
+dstart = 0.05
+estart = 0.05
+
+# Input starting values for d, e
+BioGeoBEARS_run_object$BioGeoBEARS_model_object@params_table["d","init"] = dstart
+BioGeoBEARS_run_object$BioGeoBEARS_model_object@params_table["d","est"] = dstart
+BioGeoBEARS_run_object$BioGeoBEARS_model_object@params_table["e","init"] = estart
+BioGeoBEARS_run_object$BioGeoBEARS_model_object@params_table["e","est"] = estart
+
 # Set up DEC model
 # (nothing to do; defaults)
 
@@ -436,8 +445,8 @@ check_BioGeoBEARS_run(BioGeoBEARS_run_object)
 # load the saved result.
 
 ### WILL: how does runslow false work?
-runslow = TRUE
-resfn = "tr1DEC_M0_unconstrained_v1.Rdata"
+runslow = FALSE
+resfn = "bgb/bgb_output/tree3/unconstrained/tr3DEC_M0_unconstrained_v1.Rdata"
 if (runslow)
     {
     res = bears_optim_run(BioGeoBEARS_run_object)
@@ -518,8 +527,8 @@ BioGeoBEARS_run_object$BioGeoBEARS_model_object@params_table["j","max"] = 2.9999
 
 check_BioGeoBEARS_run(BioGeoBEARS_run_object)
 
-resfn = "tr1DEC+J_M0_unconstrained_v1.Rdata"
-runslow = TRUE
+resfn = "bgb/bgb_output/tree3/unconstrained/tr3DEC+J_M0_unconstrained_v1.Rdata"
+runslow = FALSE
 if (runslow)
     {
     #sourceall("/Dropbox/_njm/__packages/BioGeoBEARS_setup/")
@@ -544,7 +553,7 @@ dev.list()                    # shows open devices
 while (!is.null(dev.list())) dev.off()
 
 
-pdffn = "tr1DEC_vs_DEC+J_M0_unconstrained_v1.pdf"
+pdffn = "bgb/bgb_output/tree3/unconstrained/tr3DEC_vs_DEC+J_M0_unconstrained_v1.pdf"
 pdf(pdffn, width=12, height=18)
 
 #######################################################
@@ -576,7 +585,7 @@ tr=tr, tipranges=tipranges)
 #######################################################
 # Plot ancestral states - DECJ
 #######################################################
-analysis_titletxt ="BioGeoBEARS DEC+J on data Chiroptera M0_unconstrained"
+analysis_titletxt ="BioGeoBEARS DEC+J Chiroptera M0_unconstrained"
 
 # Setup
 results_object = resDECj
@@ -689,7 +698,7 @@ BioGeoBEARS_run_object$BioGeoBEARS_model_object@params_table["mx01v","est"] = 0.
 check_BioGeoBEARS_run(BioGeoBEARS_run_object)
 
 runslow = TRUE
-resfn = "tr1DIVALIKE_M0_unconstrained_v1.Rdata"
+resfn = "bgb/bgb_output/tree3/unconstrained/tr3DIVALIKE_ML05_M0_unconstrained_v1.Rdata"
 if (runslow)
     {
     res = bears_optim_run(BioGeoBEARS_run_object)
@@ -702,6 +711,8 @@ if (runslow)
     load(resfn)
     resDIVALIKE = res
     }
+
+
 
 #######################################################
 # Run DIVALIKE+J
@@ -786,7 +797,7 @@ BioGeoBEARS_run_object$BioGeoBEARS_model_object@params_table["j","max"] = 1.9999
 
 check_BioGeoBEARS_run(BioGeoBEARS_run_object)
 
-resfn = "tr1DIVALIKE+J_M0_unconstrained_v1.Rdata"
+resfn = "bgb/bgb_output/tree3/unconstrained/tr3DIVALIKE+J__ML05_M0_unconstrained_v1.Rdata"
 runslow = TRUE
 if (runslow)
     {
@@ -804,7 +815,7 @@ if (runslow)
     resDIVALIKEj = res
     }
 
-pdffn = "tr1Chiroptera_DIVALIKE_vs_DIVALIKE+J_M0_unconstrained_v1.pdf"
+pdffn = "bgb/bgb_output/tree3/unconstrained/tr3DIVALIKE_vs_DIVALIKE+J_ML05_M0_unconstrained_v1.pdf"
 pdf(pdffn, width=12, height=18)
 
 #######################################################
@@ -956,7 +967,7 @@ BioGeoBEARS_run_object$BioGeoBEARS_model_object@params_table["mx01y","est"] = 0.
 check_BioGeoBEARS_run(BioGeoBEARS_run_object)
 
 runslow = TRUE
-resfn = "tr1BAYAREALIKE_M0_unconstrained_v1.Rdata"
+resfn = "bgb/bgb_output/tree3/unconstrained/tr3BAYAREALIKE_5_M0_unconstrained_v1.Rdata"
 if (runslow)
     {
     res = bears_optim_run(BioGeoBEARS_run_object)
@@ -1074,7 +1085,7 @@ BioGeoBEARS_run_object$BioGeoBEARS_model_object@params_table["j","max"] = 0.9999
 
 check_BioGeoBEARS_run(BioGeoBEARS_run_object)
 
-resfn = "tr1BAYAREALIKE+J_M0_unconstrained_v1.Rdata"
+resfn = "bgb/bgb_output/tree3/unconstrained/tr3BAYAREALIKE+J_ML05_M0_unconstrained_v1.Rdata"
 runslow = TRUE
 if (runslow)
     {
@@ -1090,7 +1101,7 @@ if (runslow)
     resBAYAREALIKEj = res
     }
 
-pdffn = "tr1BAYAREALIKE_vs_BAYAREALIKE+J_M0_unconstrained_v1.pdf"
+pdffn = "bgb/bgb_output/tree3/unconstrained/tr3BAYAREALIKE_vs_BAYAREALIKE+J_ML05_M0_unconstrained_v1.pdf"
 pdf(pdffn, width=12, height=18)
 
 #######################################################
@@ -1258,16 +1269,16 @@ teststable
 #######################################################
 
 # Loads to "restable"
-save(restable, file="bgb/tr1restable_v1_unconstrained.Rdata")
-load(file="bgb/tr1restable_v1_unconstrained.Rdata")
+save(restable, file="bgb/bgb_output/tree3/unconstrained/model_comparison_ML05/tr3restable_ML05_v1_unconstrained.Rdata")
+load(file="bgb/bgb_output/tree3/unconstrained/model_comparison_ML05/tr3restable_ML05_v1_unconstrained.Rdata")
 
 # Loads to "teststable"
-save(teststable, file="bgb/tr1teststable_v1_unconstrained.Rdata")
-load(file="bgb/tr1teststable_v1_unconstrained.Rdata")
+save(teststable, file="bgb/bgb_output/tree3/unconstrained/model_comparison_ML05/tr3teststable_ML05_v1_unconstrained.Rdata")
+load(file="bgb/bgb_output/tree3/unconstrained/model_comparison_ML05/tr3teststable_ML05_v1_unconstrained.Rdata")
 
 # Also save to text files
-write.table(restable, file="bgb/tr1restable_unconstrained.txt", quote=FALSE, sep="\t")
-write.table(unlist_df(teststable), file="bgb/tr1teststable_unconstrained.txt", quote=FALSE, sep="\t")
+write.table(restable, file="bgb/bgb_output/tree3/unconstrained/model_comparison_ML05/tr3restable_ML05_v1_unconstrained.txt", quote=FALSE, sep="\t")
+write.table(unlist_df(teststable), file="bgb/bgb_output/tree3/unconstrained/model_comparison_ML05/tr3teststable_ML05_v1_unconstrained.txt", quote=FALSE, sep="\t")
 
 #######################################################
 # Model weights of all six models
@@ -1290,12 +1301,12 @@ restable_AICc_rellike = put_jcol_after_ecol(restable_AICc_rellike)
 restable_AICc_rellike
 
 # Also save to text files
-write.table(restable_AIC_rellike, file="bgb/tr1restable_AIC_rellike_unconstrained.txt", quote=FALSE, sep="\t")
-write.table(restable_AICc_rellike, file="bgb/tr1restable_AICc_rellike_unconstrained.txt", quote=FALSE, sep="\t")
+write.table(restable_AIC_rellike, file="bgb/bgb_output/tree3/unconstrained/model_comparison_ML05/tr3restable_AIC_rellike_ML05_v1_unconstrained.txt", quote=FALSE, sep="\t")
+write.table(restable_AICc_rellike, file="bgb/bgb_output/tree3/unconstrained/model_comparison_ML05/tr3restable_AICc_rellike_ML05_v1_unconstrained.txt", quote=FALSE, sep="\t")
 
 # Save with nice conditional formatting
-write.table(conditional_format_table(restable_AIC_rellike), file="bgb/tr1restable_AIC_rellike_formatted_unconstrained.txt", quote=FALSE, sep="\t")
-write.table(conditional_format_table(restable_AICc_rellike), file="bgb/tr1restable_AICc_rellike_formatted_unconstrained.txt", quote=FALSE, sep="\t")
+write.table(conditional_format_table(restable_AIC_rellike), file="bgb/bgb_output/tree3/unconstrained/model_comparison_ML05/tr3restable_AIC_rellike_formatted_ML05_v1_unconstrained.txt", quote=FALSE, sep="\t")
+write.table(conditional_format_table(restable_AICc_rellike), file="bgb/bgb_output/tree3/unconstrained/model_comparison_ML05/tr3restable_AICc_rellike_formatted_ML05_v1_unconstrained.txt", quote=FALSE, sep="\t")
 
 #######################################################
 # Your results should be:
