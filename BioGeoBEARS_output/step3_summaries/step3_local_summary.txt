@@ -1,0 +1,27 @@
+
+================ step 3 'local': BAYAREALIKE+J+x ================
+
+tree1 ROOT: 1 trees; age 59.26-59.26 Ma (median 59.26); LnL -198.49 to -198.49 (median -198.49)
+  most probable range, number of trees: F 1 
+  P(range includes area): 2.5% / median / 97.5% across trees
+          N     C     S     E     F     M    A     I     U     Z
+2.5%  0.014 0.008 0.008 0.491 0.495 0.009 0.01 0.008 0.012 0.007
+50%   0.014 0.008 0.008 0.491 0.495 0.009 0.01 0.008 0.012 0.007
+97.5% 0.014 0.008 0.008 0.491 0.495 0.009 0.01 0.008 0.012 0.007
+
+tree1 CROWN: 1 trees; age 54.21-54.21 Ma (median 54.21); LnL -198.49 to -198.49 (median -198.49)
+  most probable range, number of trees: E 1 
+  P(range includes area): 2.5% / median / 97.5% across trees
+          N     C S     E     F     M     A     I U Z
+2.5%  0.017 0.002 0 0.565 0.178 0.001 0.062 0.182 0 0
+50%   0.017 0.002 0 0.565 0.178 0.001 0.062 0.182 0 0
+97.5% 0.017 0.002 0 0.565 0.178 0.001 0.062 0.182 0 0
+
+Parameter estimates across trees:
+              d        e     j       x    LnL
+Min.    0.00534 0.002817 0.173 -0.4519 -198.5
+1st Qu. 0.00534 0.002817 0.173 -0.4519 -198.5
+Median  0.00534 0.002817 0.173 -0.4519 -198.5
+Mean    0.00534 0.002817 0.173 -0.4519 -198.5
+3rd Qu. 0.00534 0.002817 0.173 -0.4519 -198.5
+Max.    0.00534 0.002817 0.173 -0.4519 -198.5
