@@ -1,0 +1,82 @@
+"taxon","status","areas","range_size","basis","N","C","S","E","F","M","A","I","U","Z"
+"Ageina_tobieni","Fossil","E",1,"fossil locality: Europe",0,0,0,1,0,0,0,0,0,0
+"Archaeonycteris_brailloni","Fossil","E",1,"fossil locality: Europe",0,0,0,1,0,0,0,0,0,0
+"Archaeonycteris_pollex","Fossil","E",1,"fossil locality: Europe",0,0,0,1,0,0,0,0,0,0
+"Archaeonycteris_praecursor","Fossil","E",1,"fossil locality: Europe",0,0,0,1,0,0,0,0,0,0
+"Archaeonycteris_storchi","Fossil","I",1,"fossil locality: India",0,0,0,0,0,0,0,1,0,0
+"Archaeonycteris_trigonodon","Fossil","E",1,"fossil locality: Europe",0,0,0,1,0,0,0,0,0,0
+"Australonycteris_clarkae","Fossil","U",1,"fossil locality: Australia",0,0,0,0,0,0,0,0,1,0
+"Cambaya_complexus","Fossil","I",1,"fossil locality: India",0,0,0,0,0,0,0,1,0,0
+"Carcinipteryx_liaudae","Fossil","E",1,"fossil locality: Europe",0,0,0,1,0,0,0,0,0,0
+"Carcinipteryx_maximinensis","Fossil","E",1,"fossil locality: Europe",0,0,0,1,0,0,0,0,0,0
+"Carcinipteryx_trassounius","Fossil","E",1,"fossil locality: Europe",0,0,0,1,0,0,0,0,0,0
+"Chadronycteris_rabenae","Fossil","N",1,"fossil locality: North America",1,0,0,0,0,0,0,0,0,0
+"Chambinycteris_pusilli","Fossil","F",1,"fossil locality: Africa",0,0,0,0,1,0,0,0,0,0
+"Cuvierimops_parisiensis","Fossil","E",1,"fossil locality: Europe",0,0,0,1,0,0,0,0,0,0
+"Dizzya_exsultans","Fossil","F",1,"fossil locality: Africa",0,0,0,0,1,0,0,0,0,0
+"Eppsinycteris_anglica","Fossil","E",1,"fossil locality: Europe",0,0,0,1,0,0,0,0,0,0
+"Hassianycteris_magna","Fossil","E",1,"fossil locality: Europe",0,0,0,1,0,0,0,0,0,0
+"Hassianycteris_messelensis","Fossil","E",1,"fossil locality: Europe",0,0,0,1,0,0,0,0,0,0
+"Honrovits_tsuwape","Fossil","N",1,"fossil locality: North America",1,0,0,0,0,0,0,0,0,0
+"Icaronycteris_gunnelli","Fossil","N",1,"fossil locality: North America",1,0,0,0,0,0,0,0,0,0
+"Icaronycteris_index","Fossil","N",1,"fossil locality: North America",1,0,0,0,0,0,0,0,0,0
+"Icaronycteris_menui","Fossil","E",1,"fossil locality: Europe",0,0,0,1,0,0,0,0,0,0
+"Icaronycteris_sigei","Fossil","I",1,"fossil locality: India",0,0,0,0,0,0,0,1,0,0
+"Jaegeria_cambayensis","Fossil","I",1,"fossil locality: India",0,0,0,0,0,0,0,1,0,0
+"Khonsunycteris_aegypticus","Fossil","F",1,"fossil locality: Africa",0,0,0,0,1,0,0,0,0,0
+"Khoufechia_gunnelli","Fossil","F",1,"fossil locality: Africa",0,0,0,0,1,0,0,0,0,0
+"Lapichiropteryx_xiei","Fossil","A",1,"fossil locality: Asia",0,0,0,0,0,0,1,0,0,0
+"Marnenycteris_michauxi","Fossil","E",1,"fossil locality: Europe",0,0,0,1,0,0,0,0,0,0
+"Microchiropteryx_folieae","Fossil","I",1,"fossil locality: India",0,0,0,0,0,0,0,1,0,0
+"Mixopteryx_dubia","Fossil","E",1,"fossil locality: Europe",0,0,0,1,0,0,0,0,0,0
+"Mixopteryx_perrierensis","Fossil","E",1,"fossil locality: Europe",0,0,0,1,0,0,0,0,0,0
+"Mixopteryx_weithoferi","Fossil","E",1,"fossil locality: Europe",0,0,0,1,0,0,0,0,0,0
+"Necromantis_adichaster","Fossil","E",1,"fossil locality: Europe",0,0,0,1,0,0,0,0,0,0
+"Necromantis_fragmentum","Fossil","F",1,"fossil locality: Africa",0,0,0,0,1,0,0,0,0,0
+"Onychonycteris_finneyi","Fossil","N",1,"fossil locality: North America",1,0,0,0,0,0,0,0,0,0
+"Palaeochiropteryx_sambuceus","Fossil","N",1,"fossil locality: North America",1,0,0,0,0,0,0,0,0,0
+"Palaeochiropteryx_spiegeli","Fossil","E",1,"fossil locality: Europe",0,0,0,1,0,0,0,0,0,0
+"Palaeochiropteryx_tupaiodon","Fossil","E",1,"fossil locality: Europe",0,0,0,1,0,0,0,0,0,0
+"Palaeophyllophora_rosierensis","Fossil","E",1,"fossil locality: Europe",0,0,0,1,0,0,0,0,0,0
+"Palaeophyllophora_tunisiensis","Fossil","F",1,"fossil locality: Africa",0,0,0,0,1,0,0,0,0,0
+"Phasmatonycteris_butleri","Fossil","F",1,"fossil locality: Africa",0,0,0,0,1,0,0,0,0,0
+"Phasmatonycteris_phiomensis","Fossil","F",1,"fossil locality: Africa",0,0,0,0,1,0,0,0,0,0
+"Philisis_sphingis","Fossil","F",1,"fossil locality: Africa",0,0,0,0,1,0,0,0,0,0
+"Premonycteris_vesper","Fossil","E",1,"fossil locality: Europe",0,0,0,1,0,0,0,0,0,0
+"Protonycteris_gunnelli","Fossil","I",1,"fossil locality: India",0,0,0,0,0,0,0,1,0,0
+"Protorhinolophus_shanghuangensis","Fossil","A",1,"fossil locality: Asia",0,0,0,0,0,0,1,0,0,0
+"Hipposideros_Pseudorhinolophus_africanum","Fossil","F",1,"fossil locality: Africa",0,0,0,0,1,0,0,0,0,0
+"Hipposideros_Pseudorhinolophus_schlosseri","Fossil","E",1,"fossil locality: Europe",0,0,0,1,0,0,0,0,0,0
+"Pseudovespertiliavus_parva","Fossil","F",1,"fossil locality: Africa",0,0,0,0,1,0,0,0,0,0
+"Saharaderma_pseudovampyrus","Fossil","F",1,"fossil locality: Africa",0,0,0,0,1,0,0,0,0,0
+"Stehlinia_minor","Fossil","E",1,"fossil locality: Europe",0,0,0,1,0,0,0,0,0,0
+"Tachypteron_franzeni","Fossil","E",1,"fossil locality: Europe",0,0,0,1,0,0,0,0,0,0
+"Vaylatsia_frequens","Fossil","E",1,"fossil locality: Europe",0,0,0,1,0,0,0,0,0,0
+"Vespertiliavus_aenigma","Fossil","F",1,"fossil locality: Africa",0,0,0,0,1,0,0,0,0,0
+"Vespertiliavus_kasserinensis","Fossil","F",1,"fossil locality: Africa",0,0,0,0,1,0,0,0,0,0
+"Vespertiliavus_wingei","Fossil","E",1,"fossil locality: Europe",0,0,0,1,0,0,0,0,0,0
+"Volactrix_simmonsae","Fossil","N",1,"fossil locality: North America",1,0,0,0,0,0,0,0,0,0
+"Witwatia_eremicus","Fossil","F",1,"fossil locality: Africa",0,0,0,0,1,0,0,0,0,0
+"Witwatia_schlosseri","Fossil","F",1,"fossil locality: Africa",0,0,0,0,1,0,0,0,0,0
+"Witwatia_sigei","Fossil","F",1,"fossil locality: Africa",0,0,0,0,1,0,0,0,0,0
+"Xylonycteris_stenodon","Fossil","E",1,"fossil locality: Europe",0,0,0,1,0,0,0,0,0,0
+"Cistugo_lesueuri","Extant","F",1,"MDD countries",0,0,0,0,1,0,0,0,0,0
+"Craseonycteris_thonglongyai","Extant","A",1,"MDD countries",0,0,0,0,0,0,1,0,0,0
+"Furipterus_horrens","Extant","CS",2,"MDD countries",0,1,1,0,0,0,0,0,0,0
+"Macronycteris_commersonii","Extant","M",1,"MDD countries",0,0,0,0,0,1,0,0,0,0
+"Macrotus_waterhousii","Extant","NC",2,"MDD countries",1,1,0,0,0,0,0,0,0,0
+"Lyroderma_lyra","Extant","AI",2,"MDD countries (left out as uncertain: Bhutan)",0,0,0,0,0,0,1,1,0,0
+"Miniopterus_schreibersii","Extant","EFA",3,"MDD countries (left out as uncertain: Austria, Jordan)",0,0,0,1,1,0,1,0,0,0
+"Myotis_lucifugus","Extant","N",1,"MDD countries",1,0,0,0,0,0,0,0,0,0
+"Mystacina_tuberculata","Extant","Z",1,"MDD countries",0,0,0,0,0,0,0,0,0,1
+"Myzopoda_aurita","Extant","M",1,"MDD countries",0,0,0,0,0,1,0,0,0,0
+"Natalus_stramineus","Extant","C",1,"MDD countries",0,1,0,0,0,0,0,0,0,0
+"Noctilio_leporinus","Extant","NCS",3,"MDD countries",1,1,1,0,0,0,0,0,0,0
+"Nycteris_thebaica","Extant","FA",2,"MDD countries (left out as uncertain: Lebanon, Lesotho, Liberia, Mauritania)",0,0,0,0,1,0,1,0,0,0
+"Pteronotus_parnellii","Extant","C",1,"MDD countries",0,1,0,0,0,0,0,0,0,0
+"Rhinolophus_ferrumequinum","Extant","EFAI",4,"MDD countries (left out as uncertain: Malta)",0,0,0,1,1,0,1,1,0,0
+"Rhinonicteris_aurantia","Extant","U",1,"MDD countries",0,0,0,0,0,0,0,0,1,0
+"Rhinopoma_hardwickii","Extant","AI",2,"MDD countries",0,0,0,0,0,0,1,1,0,0
+"Saccopteryx_bilineata","Extant","NCS",3,"MDD countries",1,1,1,0,0,0,0,0,0,0
+"Tadarida_brasiliensis","Extant","NCS",3,"MDD countries",1,1,1,0,0,0,0,0,0,0
+"Thyroptera_tricolor","Extant","NCS",3,"MDD countries",1,1,1,0,0,0,0,0,0,0

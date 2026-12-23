@@ -1,0 +1,3 @@
+"tree","representative_index","root_before","root_after","max_tip_age_shift","zero_branches_before","root_shift_100trees_mean","root_shift_100trees_max"
+"tree1_P1a_P2a",137,56.8599657891318,56.8599657891318,7.105427357601e-15,22,0.135088330701509,1.20000000000002
+"tree3_P1c_P2a",196,56.1758142429869,56.952069311589,7.105427357601e-15,15,0.138893700529219,1.10000000000002
