@@ -1,0 +1,8 @@
+﻿"Setting","Details and sources","Extinction rate (per Myr)","Branching rate (per Myr)","Sampling rate (per Myr) [95% CI]","ΔlnL vs free fit","Trees per topology"
+"Main analysis","Extinction rate from Morales et al. (2026); sampling rate estimated from our fossils","0.2700","0.2700","0.0877 [0.0327–0.2075]","0.253",1000
+"Low extinction","Extinction at the lower end of Morales et al.'s 95% CI","0.1033","0.1033","0.0538 [0.0210–0.1133]","0.062",100
+"High extinction","Extinction at the upper end of Morales et al.'s 95% CI","0.4609","0.4609","0.2036 [0.0650–∞]","0.669",100
+"Low sampling","Sampling at the lower end of our 95% CI","0.2700","0.2700","0.0327 [–]","2.173",100
+"High sampling","Sampling at the upper end of our 95% CI","0.2700","0.2700","0.2075 [–]","2.173",100
+"Separate branching rate","Branching rate = speciation rate of Morales et al. (2026), not the extinction rate","0.2700","0.3140","0.0877 [0.0327–0.2075]","0.253",100
+"Fossil-based extinction","Extinction rate of fossil bat genera (Eiting & Gunnell 2009); a lower bound for species","0.0730","0.0730","0.0503 [0.0197–0.1048]","0.040",100
